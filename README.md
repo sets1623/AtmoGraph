@@ -145,3 +145,13 @@ Interested in engineering applications, data analytics, intelligent systems, and
 
 AtmoGraph uses documented company relationships and heuristic network indicators. Its results are scenario-based estimates, not verified real-time supply-chain activity, actual purchase volumes, or guaranteed disruption probabilities.
 
+
+## Development Progress
+
+AtmoGraph development focuses on supply-chain network visualization,
+supplier dependency analysis, disruption scenario exploration,
+risk assessment, and improving the usability of the analysis dashboard.
+
+Future development will focus on improved network analytics,
+scenario comparison, validation, and clear reporting of analysis results.
+
